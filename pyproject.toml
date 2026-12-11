@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haproxy-stick-table-sync-validator"
+version = "0.1.0"
+description = "Deterministic HAProxy stick-table multi-node sync safety and SLO validator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task Agent" }]
+dependencies = []
+
+[project.scripts]
+haproxy-stick-table-sync-validator = "haproxy_stick_table_sync_validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["haproxy_stick_table_sync_validator*"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"

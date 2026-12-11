@@ -1,0 +1,11 @@
+{
+  "description": "Conservative deterministic canonical measurement for seed 82300. Replace with real HAProxy peer/table and observability samples.",
+  "source": "haproxy-stick-table-sync-validator canonical scenario",
+  "rebind_latency_ms": 400,
+  "persistence_hit_ratio": 0.965,
+  "offline_backend_sticky_hits": 0,
+  "persistent_dual_backend_count": 0,
+  "invariant_violations": 0,
+  "unaffected_success_ratio": 1.0,
+  "memory_caps_enforced": true
+}
